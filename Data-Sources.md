@@ -1,4 +1,3 @@
-## Data Sources
 All data sources underwent an ETL (Extract, Transform, Load) process in the Power Query Editor, ensuring data consistency, resolving missing or invalid records, and enforcing proper relationships for the star schema. This comprehensive approach enables efficient analytics and clear, meaningful visualisations within Power BI.
 
 1. **Azure SQL Database**  
